@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal stand-in for GNOME Shell's schema, used only by the tests. -->
+<schemalist>
+  <schema id="org.gnome.shell" path="/org/gnome/shell/">
+    <key name="favorite-apps" type="as">
+      <default>[]</default>
+    </key>
+  </schema>
+</schemalist>

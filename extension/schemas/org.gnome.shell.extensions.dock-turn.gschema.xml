@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<schemalist gettext-domain="dock-turn">
+  <schema id="org.gnome.shell.extensions.dock-turn" path="/org/gnome/shell/extensions/dock-turn/">
+    <key name="profiles" type="s">
+      <default>'[{"name":"Work","apps":[]},{"name":"Personal","apps":[]}]'</default>
+      <summary>Saved pinned-app profiles</summary>
+      <description>JSON array of {"name": string, "apps": [desktop-entry IDs in Dock order]}. An empty "apps" list means the profile has not been captured yet.</description>
+    </key>
+    <key name="original-favorites" type="as">
+      <default>[]</default>
+      <summary>Original pinned apps</summary>
+      <description>Exact value of org.gnome.shell favorite-apps captured immediately before Dock Turn first changed the Dock.</description>
+    </key>
+    <key name="original-saved" type="b">
+      <default>false</default>
+      <summary>Whether the original pinned apps have been captured</summary>
+      <description>Set once, together with original-favorites. While true, the backup is never overwritten.</description>
+    </key>
+  </schema>
+</schemalist>
