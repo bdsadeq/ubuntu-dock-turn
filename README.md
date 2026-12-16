@@ -8,6 +8,12 @@ Ubuntu Dock Turn is a small GNOME Shell extension for **Ubuntu 24.04 LTS (GNOME 
 - Switching changes **only which apps are pinned and their order**. Running apps, open windows and workspaces are left alone.
 - It has no account, backend, telemetry, automatic workspace switching or extra animations.
 
+## Preview
+
+![Illustrative mockup of the Dock Turn menu on Ubuntu 24.04](docs/images/ubuntu-dock-turn-release-mockup.png)
+
+*Illustrative mockup, not a live screenshot.*
+
 ## How it works
 
 | In the top-bar **Dock Turn** menu | What happens |
