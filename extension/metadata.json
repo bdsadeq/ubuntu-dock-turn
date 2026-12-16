@@ -1,0 +1,12 @@
+{
+  "uuid": "dock-turn@ubuntu-dock-turn",
+  "name": "Ubuntu Dock Turn",
+  "description": "Save named sets of pinned apps (for example Work and Personal) and swap the Ubuntu Dock between them from a small top-bar menu. Changes only which apps are pinned and their order — not running apps, windows or workspaces. Unofficial community extension; not affiliated with Canonical or GNOME.",
+  "shell-version": [
+    "46"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.dock-turn",
+  "gettext-domain": "dock-turn",
+  "version": 1,
+  "url": "https://github.com/bdsadeq/ubuntu-dock-turn"
+}
